@@ -6,6 +6,8 @@ abhi is memory-hard proof-of-work bot protection. It puts an invisible "checking
 npm install @astrine-works/abhi
 ```
 
+It runs on Node 20 or newer, Bun, Deno and Cloudflare Workers, and includes TypeScript definitions. New in 0.5.0: a live [panel](configuration.md#panel) showing what's being refused, and optional [web filter detection](configuration.md#detectfilters). Upgrading? Read [what changed](guide.md#updating).
+
 ![abhi's checking screen: a thin progress ring next to the site name, then a filled check and "verified"](./checking.png)
 
 | Read this | When you want to |
