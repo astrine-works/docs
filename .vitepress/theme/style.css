@@ -1,0 +1,16 @@
+@font-face { font-family: 'JetBrains Mono'; src: url(/jetbrains-mono.woff2) format('woff2'); font-weight: 100 800; font-display: swap; }
+
+:root {
+	--vp-font-family-base: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+	--vp-font-family-mono: var(--vp-font-family-base);
+	--vp-c-brand-1: #0668b0;
+	--vp-c-brand-2: #0873c4;
+	--vp-c-brand-3: #0873c4;
+	--vp-c-brand-soft: rgb(34 185 255 / .14);
+}
+.dark {
+	--vp-c-brand-1: #6cc6f5;
+	--vp-c-brand-2: #45b4ee;
+}
+body { font-variant-ligatures: none; }
+.vp-doc { font-size: .9rem; }

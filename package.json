@@ -1,0 +1,12 @@
+{
+  "name": "astrine-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "sh build.sh"
+  },
+  "devDependencies": {
+    "github-slugger": "^2.0.0",
+    "vitepress": "^1.6.4"
+  }
+}
