@@ -14,3 +14,4 @@
 }
 body { font-variant-ligatures: none; }
 .vp-doc { font-size: .9rem; }
+.mermaid-diagram { margin: 16px 0; overflow-x: auto; text-align: center; }

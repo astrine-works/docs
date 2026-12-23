@@ -11,7 +11,17 @@ export default defineConfig({
 	head: [['link', { rel: 'icon', type: 'image/png', href: '/icon-32.png' }]],
 	sitemap: { hostname: 'https://docs.astrine.works' },
 	// the docs are written for GitHub, so #anchors have to be slugged its way
-	markdown: { anchor: { slugify: slug } },
+	markdown: {
+		anchor: { slugify: slug },
+		// ```mermaid fences become diagrams, as they do on GitHub
+		config: (md) => {
+			const fence = md.renderer.rules.fence;
+			md.renderer.rules.fence = (tokens, i, ...rest) =>
+				tokens[i].info.trim() === 'mermaid'
+					? `<Mermaid code="${encodeURIComponent(tokens[i].content)}" />`
+					: fence(tokens, i, ...rest);
+		},
+	},
 	themeConfig: {
 		logo: '/astrine-mark.png',
 		outline: [2, 3],
